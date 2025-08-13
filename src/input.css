@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+.main_cont{
+    @apply w-full h-[100px] flex justify-center
+}
+.container{
+    @apply  max-w-[1200px] m-3
+}
+
+a:hover{
+@apply text-orange-400
+}
+
+h3{
+    @apply text-2xl text-white font-bold
+}
+
+h3:hover{
+    @apply text-orange-300 cursor-pointer
+}
+
+p{
+    @apply text-gray-500
+}
+
+.bottoms{
+    @apply flex justify-between
+}
+
+.texts{
+    @apply flex flex-col justify-between pl-4 pr-2 py-2
+}
+
+.footer-div h1{
+    @apply text-4xl text-gray-500 font-bold
+}
+
+.footer-div h2{
+    @apply text-2xl text-black font-bold
+}
+
+.footer-div h2:hover{
+    @apply text-orange-300 cursor-pointer
+}
+.footer-div p{
+    @apply text-gray-800
+}
+
+.forImg{
+    @apply w-[120px] h-[170px]
+}
